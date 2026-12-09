@@ -1,5 +1,4 @@
-<h3 align="center">Haseeb Chaudhary</h3>
-
+<h2 align="center">Haseeb Chaudhary</h2>
 <p align="center">
   <small>AI/ML Engineer | Deep Learning | Computer Vision</small>
 </p>
