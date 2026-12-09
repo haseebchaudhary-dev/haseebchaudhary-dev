@@ -1,8 +1,7 @@
 <h1 align="center">
   Haseeb Chaudhary
-  <p align="center">AI/ML Engineer | Deep Learning & Computer Vision</p>
 </h1>
-
+  <p align="center">AI/ML Engineer | Deep Learning | Computer Vision</p>
 <p align="center">
   <a href="https://github.com/haseebchaudhary-dev">
     <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub Profile" />
