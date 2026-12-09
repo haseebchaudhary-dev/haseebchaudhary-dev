@@ -1,23 +1,23 @@
-<h3 align="center">Haseeb Chaudhary</h3>
-
-<p align="center">
-  <strong>AI/ML Engineer | Deep Learning & Computer Vision</strong>
-</p>
+<h1 align="center">
+  Haseeb Chaudhary<br>
+  <sub>AI/ML Engineer | Deep Learning & Computer Vision</sub>
+</h1>
 
 <p align="center">
   <a href="https://github.com/haseebchaudhary-dev">
-    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Profile" />
+    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub Profile" />
   </a>
   &nbsp;
   <a href="https://www.linkedin.com/in/haseebchaudhary/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Profile" />
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn Profile" />
   </a>
   &nbsp;
   <a href="mailto:haseebchaudhary.dev@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Haseeb" />
+    <img src="https://img.shields.io/badge/Gmail-Contact-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email Haseeb" />
   </a>
 </p>
 
+---
 ---
 ---
 
