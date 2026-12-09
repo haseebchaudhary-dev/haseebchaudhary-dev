@@ -1,6 +1,6 @@
 <h1 align="center">
   Haseeb Chaudhary<br>
-  <sub>AI/ML Engineer | Deep Learning & Computer Vision</sub>
+  <h6>AI/ML Engineer | Deep Learning & Computer Vision</h6>
 </h1>
 
 <p align="center">
@@ -16,10 +16,6 @@
     <img src="https://img.shields.io/badge/Gmail-Contact-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email Haseeb" />
   </a>
 </p>
-
----
----
----
 
 ## About
 
