@@ -125,7 +125,7 @@ My interests include developing vision models, improving training and evaluation
 Whether you are exploring a new computer vision capability or looking to improve an existing model, I would be glad to discuss the technical challenge and potential ways to approach it.
 
 <p align="center">
-  <a href="mailto:haseebchaudhary.dev@gmail.com">
+  <a href="mailto:haseebchaudhary.dev@gmail.com"> 
     <img src="https://img.shields.io/badge/Discuss%20an%20AI%2FML%20Challenge-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Haseeb to discuss an AI or machine learning challenge" />
   </a>
   &nbsp;
