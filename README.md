@@ -1,12 +1,18 @@
+<h1 align="center">
+  Haseeb Chaudhary
+</h1>
 
+<p align="center">
+  <small>AI/ML Engineer | Deep Learning & Computer Vision</small>
+</p>
 
 ## About
 
-I am an **AI/ML Engineer focused on Deep Learning and Computer Vision**. My work centers on the model-development lifecycle: understanding the problem, preparing data, selecting appropriate architectures, building and training models, evaluating their behavior, and improving performance through structured experimentation.
+My technical focus is on developing, training, evaluating, and optimizing deep learning models for practical applications, particularly in Computer Vision. I work across the model development lifecycle, from dataset preparation and architecture selection to training, performance evaluation, error analysis, and optimization.
 
-I am particularly interested in visual intelligence problems involving images and video, including image classification, object detection, and visual analysis. Alongside model development, I focus on the engineering steps that make models useful in applications—from inference and API integration to packaging and deployment.
+I am particularly interested in image and video understanding, visual recognition, object detection, and building intelligent systems that translate model capabilities into usable applications.
 
-I approach model development with an emphasis on **problem-driven architecture selection, sound evaluation, reproducible experimentation, and maintainable implementation**. The objective is not simply to train a model, but to understand its performance and make it useful for the task it is designed to solve.
+My engineering approach emphasizes problem-driven model selection, systematic experimentation, reliable evaluation, reproducibility, and maintainable implementation.
 
 ## Core Areas of Focus
 
