@@ -1,6 +1,6 @@
 <h1 align="center">
-  Haseeb Chaudhary<br>
-  <h6>AI/ML Engineer | Deep Learning & Computer Vision</h6>
+  Haseeb Chaudhary
+  <p align="center">AI/ML Engineer | Deep Learning & Computer Vision</p>
 </h1>
 
 <p align="center">
