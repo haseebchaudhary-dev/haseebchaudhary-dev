@@ -1,21 +1,7 @@
 <h1 align="center">
   Haseeb Chaudhary
+    <sub align="center">AI/ML Engineer | Deep Learning | Computer Vision</sub>
 </h1>
-  <p align="center">AI/ML Engineer | Deep Learning | Computer Vision</p>
-<p align="center">
-  <a href="https://github.com/haseebchaudhary-dev">
-    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub Profile" />
-  </a>
-  &nbsp;
-  <a href="https://www.linkedin.com/in/haseebchaudhary/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn Profile" />
-  </a>
-  &nbsp;
-  <a href="mailto:haseebchaudhary.dev@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-Contact-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email Haseeb" />
-  </a>
-</p>
-
 ## About
 
 I am an **AI/ML Engineer focused on Deep Learning and Computer Vision**. My work centers on the model-development lifecycle: understanding the problem, preparing data, selecting appropriate architectures, building and training models, evaluating their behavior, and improving performance through structured experimentation.
