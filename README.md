@@ -5,17 +5,20 @@
 </p>
 
 <p align="center">
-  Developing, training, evaluating, and optimizing models for practical deep learning and computer vision applications.
+  <a href="https://github.com/haseebchaudhary-dev">
+    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Profile" />
+  </a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/haseebchaudhary/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Profile" />
+  </a>
+  &nbsp;
+  <a href="mailto:haseebchaudhary.dev@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Haseeb" />
+  </a>
 </p>
 
-<p align="center">
-  <a href="https://github.com/haseebchaudhary-dev">GitHub</a>
-  &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/haseebchaudhary/">LinkedIn</a>
-  &nbsp;·&nbsp;
-  <a href="mailto:haseebchaudhary.dev@gmail.com">Email</a>
-</p>
-
+---
 ---
 
 ## About
