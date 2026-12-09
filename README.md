@@ -1,11 +1,11 @@
 <h1 align="center">Haseeb Chaudhary</h1>
 
 <p align="center">
-  <strong>AI/ML Engineer · Deep Learning · Computer Vision</strong>
+  <strong>AI/ML Engineer | Deep Learning & Computer Vision</strong>
 </p>
 
 <p align="center">
-  Developing, training, evaluating, and optimizing deep learning models for practical computer vision and AI applications.
+  Developing, training, evaluating, and optimizing models for practical deep learning and computer vision applications.
 </p>
 
 <p align="center">
@@ -20,39 +20,40 @@
 
 ## About
 
-I am an **AI/ML Engineer specializing in Deep Learning and Computer Vision**, with a focus on the complete model-development lifecycle: preparing data, selecting suitable architectures, building and training models, evaluating their behavior, and improving performance through structured experimentation.
+I am an **AI/ML Engineer focused on Deep Learning and Computer Vision**. My work centers on the model-development lifecycle: understanding the problem, preparing data, selecting appropriate architectures, building and training models, evaluating their behavior, and improving performance through structured experimentation.
 
-My primary interests are visual intelligence problems involving images and video, including image recognition, object detection, and visual analysis. I also work across the engineering steps that make models useful in applications—from inference and API integration to packaging and deployment.
+I am particularly interested in visual intelligence problems involving images and video, including image classification, object detection, and visual analysis. Alongside model development, I focus on the engineering steps that make models useful in applications—from inference and API integration to packaging and deployment.
 
-I value **problem-driven model selection, evidence-based optimization, reproducible experimentation, and maintainable implementation**. My goal is to turn sound model development into AI capabilities that are useful beyond a notebook.
+I approach model development with an emphasis on **problem-driven architecture selection, sound evaluation, reproducible experimentation, and maintainable implementation**. The objective is not simply to train a model, but to understand its performance and make it useful for the task it is designed to solve.
 
-## Core Engineering Focus
+## Core Areas of Focus
 
 ### Deep Learning & Model Development
 
-- Neural network development using **Artificial Neural Networks (ANNs), CNNs, RNNs, LSTMs, and GRUs**.
-- Applying **transfer learning** and established architectures such as **ResNet** and **DenseNet**.
-- Working with **transformer-based architectures** for suitable learning tasks.
-- Implementing model-development workflows with **PyTorch, TensorFlow, and Keras**.
-- Selecting model architectures and training approaches according to the task, data, and evaluation requirements.
+- Developing neural-network solutions using **ANN, CNN, RNN, LSTM, and GRU** architectures.
+- Applying **transfer learning** and working with established architectures such as **ResNet** and **DenseNet**.
+- Exploring **transformer-based architectures** for suitable learning tasks.
+- Using **PyTorch, TensorFlow, and Keras** in deep learning model development.
+- Selecting architectures and training strategies based on the problem, dataset, and evaluation requirements.
 
 ### Model Training, Evaluation & Optimization
 
-- Preparing training data through preprocessing, feature preparation, and augmentation where appropriate.
+- Preparing datasets through appropriate preprocessing, data splitting, and augmentation.
 - Structuring training and validation workflows to support reliable model assessment.
-- Monitoring training behavior and evaluating results with task-appropriate metrics.
-- Analyzing model errors and generalization issues to identify areas for improvement.
-- Comparing experiments and tuning hyperparameters to improve model performance.
-- Considering the trade-offs between predictive performance, generalization, computational cost, and inference efficiency.
+- Monitoring training and validation behavior to identify learning and generalization issues.
+- Analyzing model errors rather than relying on a single headline metric.
+- Tuning relevant training parameters, such as learning rate, batch size, and optimizer configuration, where appropriate.
+- Comparing experiments and applying hyperparameter optimization to improve model performance.
+- Considering the trade-offs between predictive quality, generalization, computational requirements, and inference efficiency.
 
 ### Computer Vision & Image Processing
 
 - **Image classification and recognition** for visual categorization tasks.
-- **Object detection** using approaches such as YOLO, with object tracking treated as a related but distinct problem.
+- **Object detection** using approaches such as the **YOLO** model family.
 - Image preprocessing, augmentation, feature extraction, and visual analysis.
 - Image and video analysis for recognition and detection workflows.
-- Model interpretation and visual explanation using **Grad-CAM**.
-- Application areas of interest include vehicle recognition, automated visual inspection, image-quality assessment, and intelligent visual monitoring.
+- **Object tracking** as a distinct task built around detection outputs and tracking methods.
+- Model interpretation using **Grad-CAM** to help inspect areas influencing model predictions.
 
 ### Machine Learning Foundations
 
@@ -60,54 +61,72 @@ I value **problem-driven model selection, evidence-based optimization, reproduci
 - Classification, regression, and clustering.
 - Feature engineering and data preprocessing.
 - Model evaluation and hyperparameter optimization.
-- Data-driven analysis and predictive modeling.
+- Data analysis and predictive modeling.
 
 ### AI Application Engineering
 
 - Integrating trained models into practical inference workflows.
 - Developing **FastAPI** services and REST APIs for model access.
-- Connecting model inference with application interfaces and external services.
+- Connecting model inference with application workflows and external services.
 - Packaging applications with **Docker**.
 - Building and sharing model-facing applications with **Hugging Face Spaces**.
+
+## Model Development Workflow
+
+I use a structured, iterative workflow to keep model development measurable, reproducible, and aligned with the problem:
+
+1. **Problem definition** — Clarify the objective, constraints, expected outputs, and criteria for success.
+2. **Data exploration** — Inspect data quality, distributions, class balance, and potential sources of bias or leakage.
+3. **Data preparation** — Create appropriate data splits and apply preprocessing or augmentation without compromising evaluation integrity.
+4. **Baseline and architecture selection** — Establish a baseline and choose a model architecture suited to the task and available data.
+5. **Training and validation** — Configure experiments, train models, and monitor training and validation behavior.
+6. **Performance evaluation** — Select metrics according to the problem; examples include precision, recall, and F1-score for classification, IoU and mAP for object detection, and MAE or RMSE for regression.
+7. **Error analysis and optimization** — Investigate failure patterns, assess generalization, and tune relevant hyperparameters based on measured results.
+8. **Inference and integration** — Prepare model inference for use through an application or API where required.
+9. **Documentation and maintenance** — Record implementation decisions and keep code understandable, reproducible, and maintainable.
 
 ## Technical Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,opencv,fastapi,docker,git,github,vscode&perline=5" alt="Python, PyTorch, TensorFlow, OpenCV, FastAPI, Docker, Git, GitHub, and Visual Studio Code" />
+  <img src="https://skillicons.dev/icons?i=py,pytorch,tensorflow,sklearn,opencv,fastapi,docker,git,github,vscode&perline=5" alt="Python, PyTorch, TensorFlow, scikit-learn, OpenCV, FastAPI, Docker, Git, GitHub, and Visual Studio Code" />
 </p>
 
-| Area | Technologies and methods |
+| Category | Technologies and methods |
 |---|---|
-| **Deep Learning frameworks** | PyTorch · TensorFlow · Keras |
 | **Programming** | Python |
+| **Deep Learning frameworks & APIs** | PyTorch · TensorFlow · Keras |
 | **Data science** | NumPy · Pandas · Matplotlib · Seaborn · scikit-learn |
+| **Neural network architectures** | ANN · CNN · RNN · LSTM · GRU · Transformers |
 | **Computer Vision** | OpenCV · YOLO · ResNet · DenseNet · Grad-CAM |
-| **Model development** | ANN · CNN · RNN · LSTM · GRU · Transformers · Transfer Learning |
-| **Application development** | FastAPI · REST APIs · Docker · Hugging Face Spaces |
+| **Application development & deployment** | FastAPI · REST APIs · Docker · Hugging Face Spaces |
 | **Development tools** | Git · GitHub · Jupyter Notebook · Google Colab · VS Code |
 
-## Model Engineering Workflow
+<sub>Keras is a high-level deep learning API; Keras 3 supports backends including TensorFlow and PyTorch.</sub>
 
-I use a structured, iterative process to keep model development measurable and reproducible:
+## Application Areas of Interest
 
-1. **Define the problem** — Establish the objective, constraints, expected outputs, and success criteria.
-2. **Explore the data** — Assess data quality, distributions, class balance, and potential sources of bias or leakage.
-3. **Prepare the dataset** — Apply suitable preprocessing, splitting, and augmentation while protecting evaluation integrity.
-4. **Choose a baseline and architecture** — Select an approach that fits the problem and provides a meaningful baseline for comparison.
-5. **Train and validate** — Run structured training experiments and monitor model behavior on validation data.
-6. **Evaluate and diagnose** — Use relevant metrics, inspect errors, and assess how well the model generalizes.
-7. **Optimize and iterate** — Tune hyperparameters and compare alternatives based on measured results and practical constraints.
-8. **Integrate and document** — Prepare model inference for application use and document decisions to support reproducibility and maintenance.
+I am interested in applying deep learning and computer vision techniques to practical problem areas such as:
 
-## Let's Build Useful AI
+- Vehicle and object recognition.
+- Image and video understanding.
+- Automated visual inspection.
+- Image-quality assessment.
+- Visual monitoring and surveillance applications.
+- Predictive modeling and data-driven decision support.
 
-Have a **Deep Learning or Computer Vision challenge** that calls for more than a quick model experiment? I’m interested in connecting with AI teams, technology companies, startups, and clients working on practical visual intelligence and machine learning applications.
+These are areas of technical interest and problem-solving focus, not a claim that every application has been delivered in production.
 
-I welcome conversations about **developing computer vision models, improving training and evaluation workflows, optimizing model performance, and integrating model inference into usable applications**—with a focus on understanding the problem, measuring results, and choosing an approach that fits the real requirements.
+## Let's Build Intelligent Solutions
+
+I welcome conversations with **AI/ML engineering teams, technology companies, startups, and clients** working on meaningful Deep Learning and Computer Vision challenges.
+
+My interests include developing vision models, improving training and evaluation workflows, diagnosing model performance, and integrating inference into practical applications. I value clear problem definitions, technically sound methods, measurable evaluation, and solutions shaped around real requirements.
+
+Whether you are exploring a new computer vision capability or looking to improve an existing model, I would be glad to discuss the technical challenge and potential ways to approach it.
 
 <p align="center">
   <a href="mailto:haseebchaudhary.dev@gmail.com">
-    <img src="https://img.shields.io/badge/Discuss%20an%20AI%20Challenge-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Haseeb to discuss an AI challenge" />
+    <img src="https://img.shields.io/badge/Discuss%20an%20AI%2FML%20Challenge-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Haseeb to discuss an AI or machine learning challenge" />
   </a>
   &nbsp;
   <a href="https://www.linkedin.com/in/haseebchaudhary/">
@@ -116,5 +135,5 @@ I welcome conversations about **developing computer vision models, improving tra
 </p>
 
 <p align="center">
-  <strong>Build models with purpose. Optimize with evidence. Deliver useful AI.</strong>
+  <strong>Build models with purpose. Optimize with evidence. Deliver intelligent solutions.</strong>
 </p>
